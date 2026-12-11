@@ -1,322 +1,432 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jayming Liu Resume</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        padding: 2rem 1rem;
-        background: #e5e5e5;
-        color: #111;
-        font-family: "Inter", Arial, sans-serif;
-        font-size: 14px;
-        line-height: 1.3;
-      }
-      .page {
-        max-width: 52rem;
-        margin: auto;
-        background: #fff;
-        padding: 3rem 3.5rem;
-        box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
-      }
-      a {
-        color: #0645ad;
-        text-decoration: underline;
-      }
-      a:hover {
-        color: #0b0080;
-      }
-      h1 {
-        font-size: 2rem;
-        font-weight: 700;
-        margin: 0;
-        line-height: 1.1;
-      }
-      .contact {
-        color: #333;
-        font-size: 0.9rem;
-        margin-top: 0.3rem;
-      }
-      .contact .sep {
-        margin: 0 0.4rem;
-      }
-      h2 {
-        font-size: 1rem;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        margin: 0.75rem 0 0.25rem;
-        padding-bottom: 0.1rem;
-        border-bottom: 1.5px solid #111;
-      }
-      p {
-        margin: 0;
-      }
-      .row {
-        display: flex;
-        justify-content: space-between;
-        gap: 1rem;
-        margin-top: 0.2rem;
-      }
-      .row .title {
-        font-weight: 600;
-      }
-      .row .date {
-        white-space: nowrap;
-        color: #333;
-      }
-      ul {
-        margin: 0.1rem 0 0;
-        padding-left: 1.2rem;
-      }
-      li {
-        margin: 0;
-      }
-      .skills {
-        display: grid;
-        grid-template-columns: max-content 1fr;
-        column-gap: 0.9rem;
-        margin: 0;
-      }
-      .skills dt {
-        font-weight: 600;
-      }
-      .skills dd {
-        margin: 0;
-      }
-      @media (max-width: 600px) {
-        .page {
-          padding: 1.5rem 1rem;
-        }
-        .row {
-          flex-direction: column;
-          gap: 0;
-        }
-        .skills {
-          grid-template-columns: 1fr;
-        }
-        .skills dd {
-          margin-bottom: 0.3rem;
-        }
-      }
-      .print-btn {
-        position: fixed;
-        top: 1rem;
-        right: 1rem;
-        display: flex;
-        align-items: center;
-        gap: 0.4rem;
-        padding: 0.5rem 0.9rem;
-        font: 600 0.9rem "Inter", Arial, sans-serif;
-        color: #fff;
-        background: #111;
-        border: none;
-        border-radius: 6px;
-        cursor: pointer;
-        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
-      }
-      .print-btn:hover {
-        background: #333;
-      }
-      @media print {
-        .print-btn {
-          display: none;
-        }
-        @page {
-          size: letter;
-          margin: 0.4in 0.5in;
-        }
-        body {
-          background: #fff;
-          padding: 0;
-          font-size: 10.5pt;
-          line-height: 1.26;
-        }
-        h1 {
-          font-size: 20pt;
-        }
-        .page {
-          max-width: none;
-          padding: 0;
-          box-shadow: none;
-        }
-      }
-    </style>
-  </head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jayming Liu – Engineer</title>
+<meta name="description" content="Jayming Liu: engineer in Tokyo working across mechanical design, hardware builds, computer vision and AI automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F3EF;--ink:#17181A;--muted:#3A3B3E;--faint:#6B6C70;--line:#D9D7CF;--accent:#B8430C;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:var(--accent)}a:hover{color:#7E2E08}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+nav.top{position:sticky;top:0;z-index:5;background:rgba(244,243,239,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav.top .name{font:700 18px 'Space Grotesk',sans-serif;color:var(--ink);text-decoration:none}
+nav.top ul{display:flex;gap:6px 22px;flex-wrap:wrap;list-style:none;margin:0;padding:0;font-size:15px}
+nav.top ul a{color:var(--ink);text-decoration:none;padding:10px 0;display:inline-block}
+nav.top ul a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.dark{background:var(--ink);color:#F4F3EF}.btn.dark:hover{background:#000;color:#fff}
+.btn.line{border:1.5px solid var(--ink);color:var(--ink)}.btn.line:hover{background:#fff;color:var(--ink)}
+.eyebrow{font:500 13px 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(44px,7vw,80px);line-height:1;font-weight:700}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.1;font-weight:700}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.lead{font-size:20px;line-height:1.5;color:var(--muted);max-width:760px}
+header.hero{padding:72px 0 48px;border-bottom:2px solid var(--ink)}
+header.hero .wrap{display:flex;flex-direction:column;gap:22px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;font:14px 'IBM Plex Mono',monospace;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:64px 0;border-bottom:2px solid var(--ink)}
+section .head{display:flex;flex-direction:column;gap:10px;margin-bottom:28px;max-width:840px}
+section .head p{font-size:18px;color:var(--muted)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.card .k{font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.card .v{font-weight:600}
+.card .d{font-size:15px;color:var(--muted)}
+.split{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;margin-bottom:20px}
+.split .main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.split .side{flex:1 1 300px;min-width:0}
+.specs{background:var(--ink);color:#F4F3EF;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.specs .k{font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#F0A070}
+.specs dl{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px 16px;margin:0;font-size:15px}
+.specs dt{color:#A9AAAE}.specs dd{margin:0}
+.shot{background:#fff;border:1px solid var(--line);border-radius:6px;width:100%}
+.note{font-size:14px;color:var(--faint)}
+.gallery{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:18px}
+.gallery img,.gallery video{width:100%;height:300px;object-fit:cover;border-radius:6px;background:#ddd}
+.gallery .contain{object-fit:contain;background:#fff;border:1px solid var(--line)}
+.bullets{margin:0;padding-left:20px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+.stats{display:flex;flex-wrap:wrap;gap:12px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px 18px;min-width:150px}
+.stat b{display:block;font:700 26px 'Space Grotesk',sans-serif}
+.stat span{font-size:14px;color:var(--faint)}
+footer{padding:56px 0 72px}
+footer .wrap{display:flex;flex-direction:column;gap:16px}
+.motion-row{grid-template-columns:1.7fr 1fr 1fr}
+@media (max-width:860px){.motion-row{grid-template-columns:1fr}}
+.card .og{display:block;margin:-20px -20px 10px;border-bottom:1px solid var(--line);overflow:hidden;border-radius:6px 6px 0 0}
+.card .og img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;display:block;cursor:pointer}
+.card .og-text{aspect-ratio:1200/630;background:#E6E3DA;color:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:20px}
+.card .og-text span{font:700 30px "Space Grotesk",sans-serif}
+.card .og-text small{font:13px "IBM Plex Mono",monospace;color:var(--muted)}
+.range{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;max-width:900px}
+.range a{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1.5px solid var(--ink);border-radius:6px;text-decoration:none;color:var(--ink);background:#fff}
+.range a:hover{background:var(--ink);color:#F4F3EF}.range a:hover span{color:#C9CACD}
+.range b{font:700 18px 'Space Grotesk',sans-serif}.range span{font-size:14px;color:var(--faint)}
+.part{background:var(--ink);color:#F4F3EF;padding:48px 0 44px}
+.part .wrap{display:flex;flex-direction:column;gap:8px}
+.part-num{font:500 13px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#F0A070}
+.part-title{font-size:clamp(40px,6vw,64px);line-height:1}
+.part p{font-size:18px;color:#C9CACD;max-width:720px}
+section[id]{scroll-margin-top:60px}.part{scroll-margin-top:60px}
+.gallery.two{grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}
+.gallery.two img{height:auto;max-height:none;aspect-ratio:auto}
+img.flow{width:100%;border-radius:6px;background:#1E1E1E;cursor:zoom-in}
+#fontana .strip img.contain{width:380px;height:220px}
+@media (max-width:600px){.gallery.two{grid-template-columns:1fr}}
+.strip-wrap{position:relative;margin-top:18px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:6px;scrollbar-width:thin}
+.strip img,.strip video{flex:0 0 auto;width:220px;height:165px;object-fit:cover;border-radius:6px;scroll-snap-align:start;background:#ddd;cursor:zoom-in}
+.strip .contain{object-fit:contain;background:#fff;border:1px solid var(--line)}
+.strip-btn{position:absolute;top:calc(50% - 3px);transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.95);color:var(--ink);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.strip-btn.prev{left:-14px}.strip-btn.next{right:-14px}
+.strip-btn[hidden]{display:none}
+.gallery img{cursor:zoom-in}
+dialog.lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+dialog.lb::backdrop{background:rgba(10,10,12,.88)}
+dialog.lb img{display:block;max-width:92vw;max-height:88vh;object-fit:contain;border-radius:4px;background:#fff}
+dialog.lb button{position:fixed;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:26px;cursor:pointer;color:#17181A}
+dialog.lb .x{top:16px;right:16px;font-size:22px}dialog.lb .l{left:16px;top:50%}dialog.lb .r{right:16px;top:50%}
+nav.top ul{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;max-width:100%}
+nav.top ul::-webkit-scrollbar{display:none}
+nav.top ul a{white-space:nowrap}
+.stats .stat{flex:1 1 140px}
+@media (max-width:600px){nav.top ul{gap:16px;font-size:14px}nav.top .wrap{flex-wrap:nowrap}nav.top .name{flex:0 0 auto}.gallery img,.gallery video{height:240px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
 
-  <body>
-    <button class="print-btn" onclick="window.print()" aria-label="Print resume">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <polyline points="6 9 6 2 18 2 18 9"></polyline>
-        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-        <rect x="6" y="14" width="12" height="8"></rect>
-      </svg>
-      Print
-    </button>
-    <div class="page">
-      <h1>Jayming Liu</h1>
-      <div class="contact">
-        Tokyo, Shinjuku-ku<span class="sep">·</span>+81 70-9080-4369<span
-          class="sep"
-          >·</span
-        ><a href="mailto:liujayming@gmail.com">liujayming@gmail.com</a
-        ><span class="sep">·</span
-        ><a href="https://ukotoba.com" target="_blank">ukotoba.com</a>
-      </div>
+<nav class="top" aria-label="Main">
+<div class="wrap">
+<a class="name" href="#top">Jayming Liu</a>
+<ul>
+<li><a href="#part-software">Software</a></li>
+<li><a href="#part-hardware">Hardware</a></li>
+<li><a href="#part-handson">Hands-on</a></li>
+<li><a href="resume.html">Resume</a></li>
+</ul>
+</div>
+</nav>
 
-      <h2>Summary</h2>
-      <p>
-        CS graduate who designs and deploys production AI agents and business
-        process automation. Led the end-to-end digital transformation of a Tokyo
-        rental operation, from paper workflows to AI-assisted sales with
-        human-in-the-loop approval. Native English speaker, JLPT N2 Japanese.
-      </p>
+<header class="hero" id="top">
+<div class="wrap">
+<div class="eyebrow">Generalist engineer · Tokyo</div>
+<h1>Jayming Liu</h1>
+<p class="lead">I pick up whatever a problem needs and build it myself. I've put AI agents into production at a Tokyo company, designed and built a 3D printer and a CNC router from scratch, and renovated homes down to the studs. BS in Computer Science, Temple University.</p>
+<div class="range">
+<a href="#part-software"><b>Software</b><span>AI agents, full-stack apps, computer vision</span></a>
+<a href="#part-hardware"><b>Hardware</b><span>CAD, 3D printing, CNC, electronics</span></a>
+<a href="#part-handson"><b>Hands-on</b><span>Framing, tile, flooring, mini-split and water heater installs</span></a>
+</div>
+<div class="meta">
+<span>Tokyo, Japan</span>
+<a href="mailto:liujayming@gmail.com">liujayming@gmail.com</a>
+<a href="https://www.linkedin.com/in/jaymingliu/">LinkedIn</a>
+<a href="https://ukotoba.com">ukotoba.com</a>
+<span>Japan work visa through Aug 2028</span>
+</div>
+<div class="actions">
+<a class="btn dark" href="resume.html">View resume</a>
+<a class="btn line" href="resume-software.html">Software resume</a>
+<a class="btn line" href="resume-robotics.html">Robotics &amp; mechanical resume</a>
+</div>
+</div>
+</header>
 
-      <h2>Experience</h2>
-      <div class="row">
-        <span class="title">IT &amp; Operations — Fontana, Tokyo</span>
-        <span class="date">Jul 2025 – Present</span>
-      </div>
-      <ul>
-        <li>
-          Built AI agents integrated with company systems that answer customer
-          inquiries, look up tenant and business data, calculate move-in fees
-          and update listing availability. They process ~80M tokens and send
-          ~500 emails per month, with staff approving final decisions case by
-          case.
-        </li>
-        <li>
-          Designed and built the public website (<a
-            href="https://tokyocityapartments.net"
-            target="_blank"
-            >tokyocityapartments.net</a
-          >) and admin/analytics dashboard (Google Apps Script, Firebase,
-          Cloudflare R2). Increased new inquiries by 29% despite tighter visa
-          restrictions, and cut hosting and wasted ad spend by 90% with a
-          serverless backend and bot protection.
-        </li>
-        <li>
-          Built a contract generation system and tenant database that auto-fills
-          data, calculates fees and delivers personalized PDF contracts,
-          invoices and calendar invites, handling scheduling conflicts and
-          holidays.
-        </li>
-        <li>
-          Led change management: migrated staff to company-domain email, trained
-          staff on the new systems, and unified sales, cleaning and construction
-          schedules into a kanban board with automated ticketing and metric
-          tracking.
-        </li>
-      </ul>
+<div class="part" id="part-software">
+<div class="wrap">
+<div class="part-num">Part 1</div>
+<h2 class="part-title">Software</h2>
+<p>AI agents that run a real business, my own language-learning app, and real-time computer vision.</p>
+</div>
+</div>
 
-      <div class="row">
-        <span class="title"
-          >NREIP Intern — Naval Surface Warfare Center (NSWCPD), Philadelphia,
-          PA</span
-        >
-        <span class="date">Jun – Sep 2024</span>
-      </div>
-      <ul>
-        <li>
-          Built Power Apps tools tracking certifications, schedules and status
-          of Cargo Weapons Elevators on LCS and LHD/LPD class ships, with Power
-          Automate alerts for the engineering team.
-        </li>
-        <li>
-          Centralized Objective Quality Evidence (OQE) storage with search and
-          filtering, significantly reducing document retrieval time.
-        </li>
-      </ul>
+<section id="fontana">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">01 · Work · Fontana, Tokyo · 2025–now</div>
+<h2>AI agents running a rental business</h2>
+<p>I'm the only technical person at a family-owned rental company in Tokyo. I moved the business off paper and spreadsheets: AI agents that answer and follow up on customer emails, the public website, an admin and analytics dashboard, contract generation and utility bill tracking.</p>
+</div>
+<div class="stats">
+<div class="stat"><b>~500</b><span>customer emails a month</span></div>
+<div class="stat"><b>~80M</b><span>LLM tokens a month</span></div>
+<div class="stat"><b>+29%</b><span>new inquiries after the new website</span></div>
+<div class="stat"><b>−90%</b><span>hosting and wasted ad spend</span></div>
+</div>
+<div class="split" style="margin-top:28px">
+<div class="main">
+<h3>How the email agents work</h3>
+<ul class="bullets">
+<li>New inquiries and replies in existing threads arrive in Gmail. The agent gets the thread plus live availability, then routes it to an inquiry agent or a reply agent.</li>
+<li>Agents can read the private tenant and room database, update records and write emails through tools.</li>
+<li>The agents always run the same prompts and tools. A permission layer outside the model decides whether an email is sent or left as a draft, and whether database writes are real or simulated. Reviewed drafts are an exact preview of live behavior, and there is only one prompt set to maintain.</li>
+<li>The public site only ever sees a sanitized copy of availability, synced from the private database.</li>
+</ul>
+<p class="note">Built with Google Apps Script, Firebase, Cloudflare and OpenRouter, so the business can switch LLM models as prices and quality change.</p>
+</div>
+<div class="side" style="flex:1 1 460px">
+<img class="flow" src="assets/img/fontana/agent-flow.png" alt="Diagram of the email agent system: Gmail inquiries and threads feed LLM context, routing to inquiry and reply agents, tools that read the private database, update records and write email, permission gates, and drafts left for human review" loading="lazy">
+</div>
+</div>
+<h3 style="margin-top:36px">Inquiry analytics I built for the team</h3>
+<p class="note" style="margin-top:6px">From the admin dashboard: where customers come from, what predicts a booking, and when inquiries arrive.</p>
+<div class="gallery two">
+<img class="contain" src="assets/img/fontana/sankey.jpg" alt="Sankey chart tracing customers from traffic source to how they heard about Fontana to whether they booked" loading="lazy">
+<img class="contain" src="assets/img/fontana/predict.jpg" alt="Table ranking which customer traits predict a booking" loading="lazy">
+</div>
+<div class="strip-wrap"><button class="strip-btn prev" aria-label="Previous images">&#8249;</button><div class="strip">
+<img class="contain" src="assets/img/fontana/overview.jpg" alt="Dashboard overview: inquiry counts, device split, inquiry types and donut charts by timezone, language, source and length of stay" loading="lazy">
+<img class="contain" src="assets/img/fontana/daily.jpg" alt="Inquiries, bookings and views per day, and inquiries by hour" loading="lazy">
+<img class="contain" src="https://tokyocityapartments.net/og-image.webp" alt="Fontana Tokyo City Apartments website" loading="lazy" onerror="this.remove()">
+</div><button class="strip-btn next" aria-label="More images">&#8250;</button></div>
+<p style="margin-top:14px"><a href="https://tokyocityapartments.net">tokyocityapartments.net</a></p>
+</div>
+</section>
 
-      <h2>Projects</h2>
-      <div class="row">
-        <span class="title"
-          >Ukotoba — Japanese Vocabulary Learning App (<a
-            href="https://ukotoba.com"
-            target="_blank"
-            >ukotoba.com</a
-          >)</span
-        >
-      </div>
-      <ul>
-        <li>
-          Full-stack, offline-capable spaced-repetition PWA (React, TypeScript,
-          Vite, Firebase, Cloudflare R2) teaching 21,000+ Japanese words in 13+
-          languages, with all content localized per language.
-        </li>
-        <li>
-          Engineered an LLM content pipeline grounded in dictionary data to
-          minimize hallucinations, with furigana on all Japanese text and word
-          selection via deduplication, frequency, NLP and LLM-judge filtering.
-          Processed 3B+ tokens at $0.28 per million tokens.
-        </li>
-      </ul>
+<section id="software">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">02 · Side project and internship</div>
+<h2>More software</h2>
+</div>
+<div class="grid">
+<div class="card">
+<a class="og" href="https://ukotoba.com"><img src="https://ukotoba.com/og-image.png" alt="Ukotoba preview: study Japanese in your native language" width="1200" height="630" loading="lazy" onerror="this.parentNode.remove()"></a>
+<div class="k">Personal project</div>
+<h3>Ukotoba</h3>
+<div class="d">An offline-first Japanese vocabulary app (React, TypeScript, Firebase, Cloudflare R2) teaching 21,000+ words in 13+ languages. Its LLM content pipeline, grounded in dictionary data, has processed 3B+ tokens.</div>
+<a href="https://ukotoba.com">ukotoba.com</a>
+</div>
+<div class="card">
+<div class="og og-text" aria-hidden="true"><span>NSWCPD</span><small>Naval Surface Warfare Center, Philadelphia</small></div>
+<div class="k">Internship · NSWCPD · 2024</div>
+<h3>Naval engineering tools</h3>
+<div class="d">Power Apps tools tracking certifications and inspection schedules for shipboard weapons elevators, with automated alerts and searchable quality records.</div>
+</div>
+</div>
+</div>
+</section>
 
-      <div class="row">
-        <span class="title"
-          >Machine Learning Capstone — Project Lead (<a
-            href="https://github.com/Capstone-Projects-2024-Spring/project-motion"
-            target="_blank"
-            >GitHub</a
-          >)</span
-        >
-      </div>
-      <ul>
-        <li>
-          Led development of a real-time hand-gesture recognition system
-          (PyTorch, OpenCV, MediaPipe; feedforward and LSTM models) that
-          controls games through emulated mouse and keyboard input; managed via
-          Jira and Git.
-        </li>
-      </ul>
+<section id="motion">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">03 · 2024 · Temple University capstone · Project lead</div>
+<h2>Project Motion: real-time hand-gesture control</h2>
+<p>Webcam hand tracking that turns gestures into mouse and keyboard input, good enough to play Minecraft hands-free. I led a team of six and built the recognition, input and performance core.</p>
+</div>
+<div class="split">
+<div class="main">
+<ul class="bullets">
+<li>Static gesture recognition with a feedforward network, and action (motion) gestures with an LSTM over frame sequences.</li>
+<li>Mouse control, pinch-to-click, multiple hands and motion smoothing, emulated as mouse and keyboard input.</li>
+<li>NVIDIA GPU acceleration and multithreading for real-time tracking.</li>
+<li>Our own data recorder and labeling tools for building training sets; PyTorch, OpenCV, MediaPipe.</li>
+</ul>
+<div class="stats">
+<div class="stat"><b>93.7%</b><span>accuracy, 9 Minecraft gestures</span></div>
+<div class="stat"><b>0.94</b><span>F1 score</span></div>
+<div class="stat"><b>~60 fps</b><span>hand tracking</span></div>
+</div>
+<p><a href="https://github.com/Capstone-Projects-2024-Spring/project-motion">Source on GitHub</a></p>
+</div>
+<div class="side">
+<video src="assets/video/motion-action.mp4" poster="assets/img/poster-motion-action.jpg" autoplay muted loop playsinline preload="metadata" style="width:100%;border-radius:6px" aria-label="Action gesture recognition demo"></video>
+</div>
+</div>
+<div class="gallery motion-row">
+<video src="assets/video/motion-handsfree.mp4" poster="assets/img/poster-motion-handsfree.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Playing Minecraft hands-free in front of the screen"></video>
+<video src="assets/video/motion-minecraft.mp4" poster="assets/img/poster-motion-minecraft.jpg" autoplay muted loop playsinline preload="metadata" class="contain" aria-label="Playing Minecraft with hand gestures"></video>
+<img class="contain zoomable" src="assets/img/motion-confusion.png" alt="Confusion matrix for the Minecraft gesture model" loading="lazy">
+</div>
+</div>
+</section>
 
-      <h2>Education</h2>
-      <div class="row">
-        <span class="title"
-          >Temple University — BS Computer Science, GPA 3.8</span
-        >
-        <span class="date">2020 – 2024</span>
-      </div>
-      <p>
-        Presidential Scholarship, Honors, Dean's List · Study abroad at Temple
-        University Japan, Tokyo (Spring 2023)
-      </p>
-      <div class="row">
-        <span class="title"
-          >Academy of Language Arts, Tokyo — Business Japanese Program
-          (N2)</span
-        >
-        <span class="date">Oct 2024 – Jun 2025</span>
-      </div>
+<div class="part" id="part-hardware">
+<div class="wrap">
+<div class="part-num">Part 2</div>
+<h2 class="part-title">Hardware</h2>
+<p>Machines and parts I designed in CAD and built myself, from frame to firmware setup.</p>
+</div>
+</div>
 
-      <h2>Skills</h2>
-      <dl class="skills">
-        <dt>AI / LLM</dt>
-        <dd>
-          AI agents, LLM content pipelines, prompt engineering, OpenRouter,
-          DeepSeek, Claude Code
-        </dd>
-        <dt>Languages</dt>
-        <dd>Python, TypeScript, JavaScript, Java, Kotlin, C, HTML/CSS, SQL</dd>
-        <dt>Tools</dt>
-        <dd>
-          React, Vite, Firebase, Cloudflare R2, Google Apps Script, Power Apps,
-          Power Automate, PyTorch, Git
-        </dd>
-        <dt>Certifications</dt>
-        <dd>CompTIA Security+ (2025), CompTIA A+ (2025), SolidWorks CSWA (2019)</dd>
-      </dl>
-    </div>
-  </body>
+<section id="printer">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">04 · 2019–2020 · Designed and built solo</div>
+<h2>Enclosed high-speed delta 3D printer</h2>
+<p>A delta printer I designed in Onshape and built from scratch in high school: frame, joints, carriages, effector, enclosure and wiring. The first version ran as an open frame in 2019; the second added an insulated, heated enclosure for ABS and polycarbonate.</p>
+</div>
+<div class="split">
+<div class="main">
+<img class="shot" src="assets/img/cad-enclosure.jpg" alt="Onshape model of the enclosed delta printer with its feature tree" loading="lazy">
+<p class="note">83 parts and 254 features, with the geometry driven by configuration variables so the design can be resized.</p>
+</div>
+<div class="side specs">
+<div class="k">Specs</div>
+<dl>
+<dt>Speed</dt><dd>200 mm/s</dd>
+<dt>Acceleration</dt><dd>15,000 mm/s²</dd>
+<dt>Chamber</dt><dd>Heated, 60 °C</dd>
+<dt>Materials</dt><dd>ABS, polycarbonate</dd>
+<dt>Frame</dt><dd>2020 / 2040 aluminium extrusion, 3D-printed corner joints</dd>
+<dt>Motion</dt><dd>MGN9 linear rails, GT2 belts, NEMA 17 steppers</dd>
+<dt>Hotend</dt><dd>E3D V6 on a custom effector with part-cooling duct</dd>
+<dt>Firmware</dt><dd>Marlin 2.0</dd>
+</dl>
+</div>
+</div>
+<div class="gallery">
+<img class="contain" src="assets/img/cad-assembly-model.jpg" alt="Assembly model of the delta printer" loading="lazy">
+<img class="contain" src="assets/img/enclosed-front.jpg" alt="The finished enclosed printer" loading="lazy">
+<video src="assets/video/delta-printing-2019.mp4" poster="assets/img/poster-delta-printing-2019.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Version 1 printing"></video>
+<video src="assets/video/printing-closeup.mp4" poster="assets/img/poster-printing-closeup.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Close-up of the effector printing"></video>
+</div>
+<div class="strip-wrap"><button class="strip-btn prev" aria-label="Previous photos">&#8249;</button><div class="strip">
+<img class="contain" src="assets/img/cad-effector-model.jpg" alt="Custom effector with hotend and part-cooling duct" loading="lazy">
+<img class="contain" src="assets/img/drawing.png" alt="Dimensioned technical drawing with section and detail views" loading="lazy">
+<img src="assets/img/build-2019-open-frame.jpg" alt="Version 1 open-frame printer during assembly" loading="lazy">
+<img src="assets/img/printing-pulleys.jpg" alt="Printed parts on the build plate" loading="lazy">
+</div><button class="strip-btn next" aria-label="More photos">&#8250;</button></div>
+</div>
+</section>
+
+<section id="cnc">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">05 · 2020–2021 · Built solo</div>
+<h2>Desktop CNC router and machined parts</h2>
+<p>A small three-axis gantry router I built from scratch: stepper-driven axes on linear rails, with a spindle on the Z axis. I generate the toolpaths in CAM and hold stock down with clamps I designed and 3D-printed.</p>
+</div>
+<div class="gallery">
+<video src="assets/video/cnc-milling.mp4" poster="assets/img/poster-cnc-milling.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The router milling sheet stock"></video>
+<video src="assets/video/cnc-router.mp4" poster="assets/img/poster-cnc-router.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The CNC router running"></video>
+<img src="assets/img/alu-part.jpg" alt="Machined aluminium part" loading="lazy">
+<img src="assets/img/alu-edge.jpg" alt="Close-up of a machined aluminium edge" loading="lazy">
+</div>
+</div>
+</section>
+
+<section id="battery">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">06 · Published design</div>
+<h2>DeWalt-compatible 21700 battery case</h2>
+<p>A 3D-printable case for building a replacement DeWalt 20V tool battery from standard lithium cells, published on Cults3D. Four variants (5 or 10 cells, 21700 or 18650) share the same outer size so they fit the tools. Each uses a DeWalt BMS board, M4 screws and a small spring. The recommended 5-cell 21700 build costs under $30 in parts.</p>
+<p><a href="https://cults3d.com/en/3d-model/tool/dewalt-battery-case-21700">View the model on Cults3D</a></p>
+</div>
+<div class="gallery">
+<img class="contain" src="assets/img/battery/cad-render.jpg" alt="CAD render of the assembled battery case" loading="lazy">
+<img src="assets/img/battery/printed-case.jpg" alt="Printed battery case" loading="lazy">
+<img src="assets/img/battery/on-drill.jpg" alt="Printed battery mounted on an impact driver" loading="lazy">
+<img src="assets/img/battery/charge-leds.jpg" alt="Charge-level LEDs lit on the printed battery" loading="lazy">
+</div>
+<div class="strip-wrap"><button class="strip-btn prev" aria-label="Previous photos">&#8249;</button><div class="strip">
+<img src="assets/img/battery/prototype.jpg" alt="Early prototype on an impact driver" loading="lazy">
+<img class="contain" src="assets/img/battery/case-top-rails.jpg" alt="Case top with the rails and terminal slot that fit the tool" loading="lazy">
+<img class="contain" src="assets/img/battery/case-bottom.jpg" alt="Case bottom for the 5-cell version" loading="lazy">
+<img class="contain" src="assets/img/battery/cell-holder.jpg" alt="5-cell 21700 holder" loading="lazy">
+</div><button class="strip-btn next" aria-label="More photos">&#8250;</button></div>
+</div>
+</section>
+
+
+
+<div class="part" id="part-handson">
+<div class="wrap">
+<div class="part-num">Part 3</div>
+<h2 class="part-title">Hands-on</h2>
+<p>The same habits applied to houses: plan it, learn the trade, do it properly.</p>
+</div>
+</div>
+
+<section id="renovation">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">07 · 2022–2024</div>
+<h2>Home renovation</h2>
+<p>Outside of engineering I do renovation work to a professional standard: framing, drywall, waterproofed tile showers, flooring, accent walls, lighting, and installing mini-split and water heater units.</p>
+</div>
+<div class="gallery">
+<img src="assets/img/reno/shower-finished.jpg" alt="Finished tiled shower with mosaic band and niche" loading="lazy">
+<img src="assets/img/reno/room-finished.jpg" alt="Finished bedroom with hardwood floor and LED-lit wood accent strips" loading="lazy">
+<img src="assets/img/reno/herringbone-finished.jpg" alt="Finished herringbone accent wall with trim" loading="lazy">
+<video src="assets/video/reno-led.mp4" poster="assets/img/poster-reno-led.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Color-changing LED strip behind a wood accent panel"></video>
+</div>
+<div class="strip-wrap"><button class="strip-btn prev" aria-label="Previous photos">&#8249;</button><div class="strip">
+<img src="assets/img/reno/shower-framing.jpg" alt="Shower stall framed with cement board and a niche" loading="lazy">
+<img src="assets/img/reno/shower-waterproofing.jpg" alt="Shower walls and pan sealed with liquid waterproofing membrane" loading="lazy">
+<img src="assets/img/reno/shower-fixtures.jpg" alt="Finished shower with fixtures installed" loading="lazy">
+<img src="assets/img/reno/room-framing.jpg" alt="Room stripped to the studs during framing" loading="lazy">
+<img src="assets/img/reno/room-drywall.jpg" alt="Same room after drywall and mudding" loading="lazy">
+<img src="assets/img/reno/herringbone-layout.jpg" alt="Herringbone wood accent wall being laid out" loading="lazy">
+<img src="assets/img/reno/stone-wall.jpg" alt="Stacked-stone accent wall" loading="lazy">
+<img src="assets/img/reno/floor-tile.jpg" alt="Tiled entry floor with accent inserts" loading="lazy">
+<img src="assets/img/reno/mini-split.jpg" alt="Mini-split outdoor unit with line set and disconnect" loading="lazy">
+<img src="assets/img/reno/water-heater.jpg" alt="Installed water heater" loading="lazy">
+</div><button class="strip-btn next" aria-label="More photos">&#8250;</button></div>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap">
+<div class="head">
+<div class="eyebrow">Skills</div>
+<h2>Toolbox</h2>
+<p>Tools I use across all three areas.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="k">CAD</div><div class="v">SolidWorks (CSWA), Fusion 360, Onshape</div><div class="d">Parametric 3D models, assemblies and technical drawings</div></div>
+<div class="card"><div class="k">Fabrication</div><div class="v">3D printing, CNC and CAM</div><div class="d">ABS and polycarbonate printing, CNC toolpaths, common manufacturing processes</div></div>
+<div class="card"><div class="k">Electronics &amp; robotics</div><div class="v">Arduino, stepper motion, Marlin</div><div class="d">Hands-on use of a 6-axis robot arm</div></div>
+<div class="card"><div class="k">Software &amp; AI</div><div class="v">Python, TypeScript, C</div><div class="d">Computer vision, LLM pipelines, AI agents, full-stack web apps</div></div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="lead">Looking for a role in Tokyo where range is useful: software, automation, robotics or AI engineering. Native English, business-level Japanese.</p>
+<div class="actions">
+<a class="btn dark" href="mailto:liujayming@gmail.com">liujayming@gmail.com</a>
+<a class="btn line" href="https://www.linkedin.com/in/jaymingliu/">LinkedIn</a>
+<a class="btn line" href="resume.html">Resume</a>
+</div>
+</div>
+</footer>
+
+<dialog class="lb" aria-label="Photo viewer"><img alt=""><button class="x" aria-label="Close">&#10005;</button><button class="l" aria-label="Previous">&#8249;</button><button class="r" aria-label="Next">&#8250;</button></dialog>
+<script>
+document.querySelectorAll('.strip-wrap').forEach(w=>{
+  const s=w.querySelector('.strip'),p=w.querySelector('.prev'),n=w.querySelector('.next');
+  const upd=()=>{p.hidden=s.scrollLeft<4;n.hidden=s.scrollLeft+s.clientWidth>=s.scrollWidth-4};
+  p.onclick=()=>s.scrollBy({left:-s.clientWidth*0.8});n.onclick=()=>s.scrollBy({left:s.clientWidth*0.8});
+  s.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+});
+const lb=document.querySelector('dialog.lb'),li=lb.querySelector('img');let set=[],i=0;
+const show=()=>{li.src=set[i].src;li.alt=set[i].alt};
+document.querySelectorAll('section').forEach(sec=>{
+  const imgs=[...sec.querySelectorAll('.gallery img,.strip img,img.flow')];
+  imgs.forEach((im,k)=>im.addEventListener('click',()=>{set=imgs;i=k;show();lb.showModal()}));
+});
+lb.querySelector('.x').onclick=()=>lb.close();
+lb.querySelector('.l').onclick=()=>{i=(i-1+set.length)%set.length;show()};
+lb.querySelector('.r').onclick=()=>{i=(i+1)%set.length;show()};
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+addEventListener('keydown',e=>{if(!lb.open)return;if(e.key==='ArrowLeft')lb.querySelector('.l').click();if(e.key==='ArrowRight')lb.querySelector('.r').click()});
+</script>
+</body>
 </html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jayming Liu – Resume (Software)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 2rem 1rem;
+        background: #e5e5e5;
+        color: #111;
+        font-family: "Inter", Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.3;
+      }
+      .page {
+        max-width: 52rem;
+        margin: auto;
+        background: #fff;
+        padding: 3rem 3.5rem;
+        box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
+      }
+      a {
+        color: #0645ad;
+        text-decoration: underline;
+      }
+      a:hover {
+        color: #0b0080;
+      }
+      h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin: 0;
+        line-height: 1.1;
+      }
+      .contact {
+        color: #333;
+        font-size: 0.9rem;
+        margin-top: 0.3rem;
+      }
+      .contact .sep {
+        margin: 0 0.4rem;
+      }
+      h2 {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        margin: 0.75rem 0 0.25rem;
+        padding-bottom: 0.1rem;
+        border-bottom: 1.5px solid #111;
+      }
+      p {
+        margin: 0;
+      }
+      .row {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-top: 0.2rem;
+      }
+      .row .title {
+        font-weight: 600;
+      }
+      .row .date {
+        white-space: nowrap;
+        color: #333;
+      }
+      ul {
+        margin: 0.1rem 0 0;
+        padding-left: 1.2rem;
+      }
+      li {
+        margin: 0;
+      }
+      .skills {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        column-gap: 0.9rem;
+        margin: 0;
+      }
+      .skills dt {
+        font-weight: 600;
+      }
+      .skills dd {
+        margin: 0;
+      }
+      @media (max-width: 600px) {
+        .page {
+          padding: 1.5rem 1rem;
+        }
+        .row {
+          flex-direction: column;
+          gap: 0;
+        }
+        .skills {
+          grid-template-columns: 1fr;
+        }
+        .skills dd {
+          margin-bottom: 0.3rem;
+        }
+      }
+      .print-btn {
+        position: fixed;
+        top: 1rem;
+        right: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.5rem 0.9rem;
+        font: 600 0.9rem "Inter", Arial, sans-serif;
+        color: #fff;
+        background: #111;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      }
+      .print-btn:hover {
+        background: #333;
+      }
+      @media print {
+        .print-btn {
+          display: none;
+        }
+        @page {
+          size: letter;
+          margin: 0.4in 0.5in;
+        }
+        body {
+          background: #fff;
+          padding: 0;
+          font-size: 10.5pt;
+          line-height: 1.26;
+        }
+        h1 {
+          font-size: 20pt;
+        }
+        .page {
+          max-width: none;
+          padding: 0;
+          box-shadow: none;
+        }
+      }
+      .top-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+        max-width: 52rem;
+        margin: 0 auto 1rem;
+      }
+      .top-links a {
+        padding: 0.5rem 0.9rem;
+        font: 600 0.9rem "Inter", Arial, sans-serif;
+        color: #111;
+        background: #fff;
+        border-radius: 6px;
+        text-decoration: none;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      }
+      .top-links a:hover {
+        background: #f2f2f2;
+      }
+      @media print {
+        .top-links {
+          display: none;
+        }
+      }
+      @media (max-width: 900px) {
+        .top-links, .print-btn {
+          position: static;
+          margin: 0 auto 1rem;
+        }
+        .top-links {
+          justify-content: center;
+        }
+        .print-btn {
+          display: none;
+        }
+      }
+      .top-links a.on { background: #111; color: #fff; }
+    </style>
+  </head>
+
+  <body>
+<nav class="top-links" aria-label="Site"><a href="./">&larr; Portfolio</a><a href="resume.html">General</a><a href="resume-software.html" class="on">Software</a><a href="resume-robotics.html">Robotics &amp; Mechanical</a><a href="assets/Jayming-Liu-Resume-Software.pdf" download>PDF</a></nav>
+<button class="print-btn" onclick="window.print()" aria-label="Print resume">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+        <rect x="6" y="14" width="12" height="8"></rect>
+      </svg>
+      Print
+    </button>
+<div class="page">
+<h1>Jayming Liu</h1>
+<div class="contact">
+Tokyo, Shinjuku-ku<span class="sep">·</span>+81 70-9080-4369<span class="sep">·</span><a href="mailto:liujayming@gmail.com">liujayming@gmail.com</a><span class="sep">·</span><a href="https://jaylikesminecraft.github.io" target="_blank">jaylikesminecraft.github.io</a><span class="sep">·</span>Japan work visa through Aug 2028
+</div>
+<h2>Summary</h2>
+<p>Software engineer who designs and deploys production AI agents and business automation. Led the end-to-end digital transformation of a Tokyo rental operation as its only technical staff, from paper workflows to AI-assisted sales with human-in-the-loop approval. Native English; business-level Japanese (took JLPT N2 Dec 2026, results Feb 2027).</p>
+<h2>Experience</h2>
+<div class="row">
+<span class="title">IT &amp; Operations — Fontana, Tokyo</span>
+<span class="date">Jul 2025 – Present</span>
+</div>
+<ul>
+<li>Built AI agents that answer and follow up on customer inquiries, look up tenant data, calculate move-in fees and update listing availability (~80M tokens, ~500 emails per month). A permission layer outside the model decides whether emails are sent or left as drafts and whether database writes are real, so the drafts staff review are an exact preview of live behavior.</li>
+<li>Built the public website (<a href="https://tokyocityapartments.net" target="_blank">tokyocityapartments.net</a>) and an admin/analytics dashboard (Google Apps Script, Firebase, Cloudflare R2) tracking inquiry sources and booking predictors. Increased new inquiries 29% and cut hosting and wasted ad spend by 90%.</li>
+<li>Built an LLM document-extraction pipeline that digitizes ~1,000 paper-only utility bills and invoices per month from photos.</li>
+<li>Built a contract generation system and tenant database that auto-fills data, calculates fees and delivers personalized PDF contracts, invoices and calendar invites.</li>
+<li>Led change management: trained staff on the new systems and unified sales, cleaning and construction schedules into a kanban board with automated ticketing.</li>
+</ul>
+<div class="row">
+<span class="title">NREIP Intern — Naval Surface Warfare Center (NSWCPD), Philadelphia, PA</span>
+<span class="date">Jun – Sep 2024</span>
+</div>
+<ul>
+<li>Built Power Apps tools tracking certifications and schedules for shipboard weapons elevators, with automated alerts and searchable quality records.</li>
+</ul>
+<h2>Projects</h2>
+<div class="row">
+<span class="title">Ukotoba — Japanese Vocabulary Learning App (<a href="https://ukotoba.com" target="_blank">ukotoba.com</a>)</span>
+<span class="date">2025 – Present</span>
+</div>
+<ul>
+<li>Full-stack, offline-capable spaced-repetition PWA (React, TypeScript, Firebase, Cloudflare R2) teaching 21,000+ Japanese words in 13+ languages.</li>
+<li>LLM content pipeline grounded in dictionary data to minimize hallucinations, with word selection via deduplication, frequency, NLP and LLM-judge filtering; 3B+ tokens processed at $0.28 per million.</li>
+</ul>
+<div class="row">
+<span class="title">Machine Learning Capstone — Project Lead (<a href="https://github.com/Capstone-Projects-2024-Spring/project-motion" target="_blank">GitHub</a>)</span>
+<span class="date">2024</span>
+</div>
+<ul>
+<li>Led a team of six building real-time hand-gesture recognition (PyTorch, OpenCV, MediaPipe; feedforward and LSTM models) that controls games through emulated mouse and keyboard input; 93.7% accuracy on 9 gestures.</li>
+</ul>
+<h2>Education</h2>
+<div class="row">
+<span class="title">Temple University — BS Computer Science, GPA 3.8</span>
+<span class="date">2020 – 2024</span>
+</div>
+<p>Presidential Scholarship, Honors, Dean's List · Study abroad at Temple University Japan, Tokyo (Spring 2023)</p>
+<div class="row">
+<span class="title">Academy of Language Arts, Tokyo — Business Japanese Program</span>
+<span class="date">Oct 2024 – Jun 2025</span>
+</div>
+<h2>Skills</h2>
+<dl class="skills">
+<dt>AI / LLM</dt>
+<dd>AI agents, LLM content pipelines, prompt engineering, OpenRouter, Claude Code</dd>
+<dt>Languages</dt>
+<dd>Python, TypeScript, JavaScript, Java, Kotlin, C, HTML/CSS, SQL</dd>
+<dt>Tools</dt>
+<dd>React, Vite, Firebase, Cloudflare R2, Google Apps Script, Power Apps, Power Automate, PyTorch, OpenCV, Git</dd>
+<dt>Certifications</dt>
+<dd>CompTIA Security+ (2025), CompTIA A+ (2025), SolidWorks CSWA (2019)</dd>
+</dl>
+</div>
+</body>
+</html>
